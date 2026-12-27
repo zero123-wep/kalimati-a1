@@ -1,0 +1,27 @@
+{
+  "name": "كلماتي A1 — حفظ الكلمات باللعب",
+  "short_name": "كلماتي A1",
+  "description": "1211 كلمة إنجليزي مستوى A1 بطريقة لعبة مع تكرار متباعد.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F7FC",
+  "theme_color": "#F5F7FC",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
