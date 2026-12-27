@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6355E8"/><stop offset="1" stop-color="#0FA97C"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F9FF"/><stop offset="1" stop-color="#E9F7F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="228" r="146" fill="none" stroke="url(#g)" stroke-width="26" stroke-linecap="round" stroke-dasharray="700 220" transform="rotate(-90 256 228)"/>
+  <circle cx="256" cy="228" r="86" fill="none" stroke="url(#g)" stroke-width="18" opacity=".28"/>
+  <text x="256" y="262" font-family="system-ui,Segoe UI,sans-serif" font-size="104" font-weight="800" fill="#141A2C" text-anchor="middle">A1</text>
+  <text x="256" y="404" font-family="system-ui,Segoe UI,sans-serif" font-size="58" font-weight="700" fill="#6E7793" text-anchor="middle">كلماتي</text>
+</svg>
